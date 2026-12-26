@@ -1,18 +1,22 @@
 # Lucas Kopietz
 
-I build AI tools for teams at work, and check that they work before anyone relies on them. I've been at one B2B software company for nine years, in product roles since 2021. I also teach colleagues to use Claude.
-
-On my own time, I've built and deployed ten of my own apps and sites by myself since March 2026. AI agents write most of the code. I built the rules, reviews and checks they work under.
+I build AI tools and test them before I trust them. I've spent nine years at one B2B software company, from customer support to payments, where I built AI tools for the payments team. I also teach colleagues to use Claude.
 
 My work is AI enablement, AI operations and product operations. Site: [lucaskopietz.com](https://www.lucaskopietz.com). LinkedIn: [lucaskopietz](https://www.linkedin.com/in/lucaskopietz).
 
 ## What I built in the open
 
-- [honesty-kits](https://github.com/lkopietz3-byte/honesty-kits): 15 small TypeScript libraries. Most check what an AI product claims: citations, numbers, accuracy figures. A few guard how it runs: agent reports, audit logs, spend caps. You can try all 15 in your browser.
-- [honesty-mcp](https://github.com/lkopietz3-byte/honesty-mcp): runs the kits as tools in Claude Code and other MCP clients that can start a local server. `npx -y honesty-mcp`.
-- [accuracy-claim-kit](https://github.com/lkopietz3-byte/accuracy-claim-kit): does an accuracy number have the evidence to carry it? From a clone with Python 3, run npm ci, then npm run bench: it checks the kit against a second implementation of the same rules and against the holdout labels.
+15 small TypeScript libraries. Most check what an AI product claims, and a few guard how it runs. An MCP server runs them as tools. The kits are MIT licensed and have no runtime dependencies, and every package on npm carries signed build provenance. [Try them in your browser](https://honestykits.com).
 
-The four apps on my site (ContextOps, ProofPrism, Disclosed and LaunchPlanr) aren't on this account. Their pages show how they work and where they stop. I also built [Night School](https://www.lucaskopietz.com/work/night-school), a 26-week learning app for myself, to understand the code my agents write. Its page has a demo you can try.
+Start with these three:
+
+- [number-trace-kit](https://github.com/lkopietz3-byte/number-trace-kit): does every number in an AI answer appear in its source? On a 150-answer holdout it flagged 71 of 75 answers with an unsupported number; a plain regex flagged 74. It raised fewer false alarms on clean answers: 11 of 75 against 22. One test set, not a general accuracy rate. The benchmark reruns from the repo.
+- [accuracy-claim-kit](https://github.com/lkopietz3-byte/accuracy-claim-kit): do the counts behind "99% accurate" carry the figure? Its tests require a match with statsmodels, scipy, scikit-learn and irrCAC within 1e-12. To rerun its benchmark, clone it with Python 3 installed, run npm ci, then npm run bench.
+- [honesty-mcp](https://github.com/lkopietz3-byte/honesty-mcp): runs the checks as tools in Claude Code and other MCP clients that can start a local server. It is listed in the official MCP registry. `claude mcp add honesty-mcp -- npx -y honesty-mcp`
+
+Also: [agent-receipt-kit](https://github.com/lkopietz3-byte/agent-receipt-kit) compares an AI agent's report with its allowed actions and cited evidence ([the AI review on its 0.3.0 release pull request](https://github.com/lkopietz3-byte/agent-receipt-kit/pull/14)). The other kits are listed in [honesty-kits](https://github.com/lkopietz3-byte/honesty-kits).
+
+The code for the four apps on my site (ContextOps, Stopped Trials, Expert Findings and LaunchPlanr) isn't public. Their pages show how they work and where they stop. To run something, try the [code sample](https://www.lucaskopietz.com/work/build-proof/sample): a small decision rule with no dependencies. Run `npm run verify`. I also built [Dangerous Path](https://www.lucaskopietz.com/work/dangerous-path), a 26-week learning app for myself, to understand the code my agents write. Its page has a demo you can try.
 
 ## How I teach
 
