@@ -16,7 +16,7 @@ Start with these three:
 
 Also: [agent-receipt-kit](https://github.com/lkopietz3-byte/agent-receipt-kit) compares an AI agent's report with its allowed actions and cited evidence ([the AI review on its 0.3.0 release pull request](https://github.com/lkopietz3-byte/agent-receipt-kit/pull/14)). The other kits are listed in [honesty-kits](https://github.com/lkopietz3-byte/honesty-kits).
 
-The code for the four apps on my site (ContextOps, Stopped Trials, Expert Findings and LaunchPlanr) isn't public. Their pages show how they work and where they stop. To run something, try the [code sample](https://www.lucaskopietz.com/work/build-proof/sample): a small decision rule with no dependencies. Run `npm run verify`. I also built [Dangerous Path](https://www.lucaskopietz.com/work/dangerous-path), a 26-week learning app for myself, to understand the code my agents write. Its page has a demo you can try.
+The code for Stopped Trials, Expert Findings and LaunchPlanr isn't public. Their pages on my site show how they work and where they stop. The [renewal call list](https://www.lucaskopietz.com/work/account-worklist) is a sample on made-up accounts that ranks the week's calls and shows why. To run something, try the [code sample](https://www.lucaskopietz.com/work/build-proof/sample): a small decision rule with no dependencies. Run `npm run verify`. I also built [Dangerous Path](https://www.lucaskopietz.com/work/dangerous-path), a 26-week learning app for myself, to understand the code my agents write. Its page has a demo you can try.
 
 ## How I teach
 
